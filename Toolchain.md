@@ -32,3 +32,4 @@ First release
 * Social
 * Chat
 * App installer
+* Search
