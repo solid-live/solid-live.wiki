@@ -4,6 +4,7 @@ First release
 
 * nodejs -- ldnode
 * nodejs -- webcredits
+* nodejs -- webtorrent
 
 ## Maintainance
 
