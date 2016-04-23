@@ -30,7 +30,8 @@ First release
 * File Storage (WARP)
 * Dashboard
 * Inbox
-* Media
+* Media Library
+* Contacts Manager
 * Task Manager
 * Wallet
 * Social
