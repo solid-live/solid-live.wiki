@@ -35,6 +35,9 @@ First release
 * Wallet
 * Social
 * Chat
+* Games
+* Scheduler
+* Calendar
 * App installer
 * Search
 * Account manager
