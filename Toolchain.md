@@ -27,6 +27,7 @@ First release
 * Sign up
 * Invite Manager
 * Profile Manager
+* File Storage (WARP)
 * Dashboard
 * Inbox
 * Media
