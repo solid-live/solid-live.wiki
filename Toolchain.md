@@ -40,9 +40,9 @@
 * Social Network
 * Chat and IM
 * Games
-* Scheduler and Meetings
-* Calendar
+* Scheduler, Calendar and Meetings
 * Document Editor and Realtime Pad
 * App installer
 * Search
 * Account manager
+* Mashlib generic data browser
