@@ -37,12 +37,12 @@
 * Contacts Manager
 * Task Manager
 * Wallet
-* Social
-* Chat
+* Social Network
+* Chat and IM
 * Games
-* Scheduler
+* Scheduler and Meetings
 * Calendar
-* Document Editor
+* Document Editor and Realtime Pad
 * App installer
 * Search
 * Account manager
