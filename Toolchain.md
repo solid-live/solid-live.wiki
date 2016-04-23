@@ -24,8 +24,10 @@ First release
 
 ## Apps Wishlist
 
-* Dashboard
+* Invites
+* Sign up
 * Profile Manager
+* Dashboard
 * Inbox
 * Media
 * Task Manager
@@ -34,3 +36,4 @@ First release
 * Chat
 * App installer
 * Search
+* Account manager
