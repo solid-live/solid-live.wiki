@@ -24,8 +24,8 @@ First release
 
 ## Apps Wishlist
 
-* Invites
 * Sign up
+* Invite Manager
 * Profile Manager
 * Dashboard
 * Inbox
