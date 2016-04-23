@@ -28,6 +28,7 @@ First release
 * Inbox
 * Media
 * Task Manager
+* Wallet
 * Social
 * Chat
 * App installer
