@@ -39,6 +39,7 @@ First release
 * Games
 * Scheduler
 * Calendar
+* Document Editor
 * App installer
 * Search
 * Account manager
