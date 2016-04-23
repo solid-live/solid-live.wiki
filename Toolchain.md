@@ -13,7 +13,7 @@
 * pm2
 * start scripts
 * cron
-* production environment ubuntu
+* production environment ubuntu 16.04
 
 ## Web
 
