@@ -7,6 +7,7 @@
 * nodejs -- ldnode
 * nodejs -- webcredits
 * nodejs -- webtorrent
+* datastore -- mysql
 
 ## Maintainance
 
