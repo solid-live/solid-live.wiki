@@ -1,0 +1,23 @@
+pm2 deployment
+
+prerequisites
+
+* mysql
+* add mysql user
+
+deploy ldnode
+
+```
+var ldnode = require('ldnode')
+var ldp = ldnode.createServer({
+    key: '../localhost.key',
+    cert: '../localhost.cert',
+    verbose: true,
+    webid: true
+})
+ldp.listen(8443, function() {
+  // Started Linked Data Platform
+})
+```
+
+deploy webcredits
