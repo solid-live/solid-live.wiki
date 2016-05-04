@@ -20,6 +20,7 @@ ldp.listen(8443, function() {
   // Started Linked Data Platform
 })
 ```
+Optionally as JSON
 
 ```
 [{
@@ -33,3 +34,8 @@ ldp.listen(8443, function() {
 ```
 
 deploy webcredits
+
+
+saving
+
+sudo pm2 startup
