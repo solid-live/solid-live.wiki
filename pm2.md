@@ -21,4 +21,15 @@ ldp.listen(8443, function() {
 })
 ```
 
+```
+[{
+  "name"      : "LD Node",
+  "script"    : "./ldnode.js",
+  "args"      : "['-v']",
+  "env": {
+    "DEBUG": "*",
+  }
+}]
+```
+
 deploy webcredits
