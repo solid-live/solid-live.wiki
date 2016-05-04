@@ -1,11 +1,11 @@
-pm2 deployment
+## pm2 deployment
 
-prerequisites
+### prerequisites
 
 * mysql
 * add mysql user
 
-deploy ldnode
+### deploy ldnode
 
 ```
 var ldnode = require('ldnode')
@@ -33,9 +33,9 @@ Optionally as JSON
 }]
 ```
 
-deploy webcredits
+### deploy webcredits
 
 
-saving
+### saving
 
 sudo pm2 startup
