@@ -12,6 +12,7 @@ var ldnode = require('ldnode')
 var ldp = ldnode.createServer({
     key: '../localhost.key',
     cert: '../localhost.cert',
+    root: '../accounts/,
     verbose: true,
     webid: true
 })
