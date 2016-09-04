@@ -1,5 +1,7 @@
 # 1. Sign in or sign up to github
 
+https://github.com/join
+
 This step is optional, but will enable a few extra features in solid live such as:
 
 - Ability to generate and sign key pairs
@@ -8,8 +10,6 @@ This step is optional, but will enable a few extra features in solid live such a
 - Ability to sign the [code of conduct](https://github.com/solid-live/code-of-conduct)
 
 If you already have a key pair you may skip this step.  It is possible to sign up to github here:
-
-https://github.com/join
 
 # 2. Generation of key pair
 
