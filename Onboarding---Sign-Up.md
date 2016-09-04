@@ -13,3 +13,6 @@ https://github.com/join
 
 # 2. Generation of key pair
 
+## Prerequisite
+
+Every user will get a subdomain on solid live of the form `username.solid.live`.  This is done on a first come, 
