@@ -4,8 +4,8 @@ This step is optional, but will enable a few extra features in solid live such a
 
 - Ability to generate and sign key pairs
 - Ability to comment on code and raise issues
-- Ability to sign the code of conduct
 - Access to additional cloud storage and code hosting
+- Ability to sign the code of conduct
 
 If you already have a key pair you may skip this step.  It is possible to sign up to github here:
 
